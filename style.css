@@ -1,0 +1,299 @@
+:root {
+    --bg: #081b29;
+    --text: #ededed;
+    --main: #0ef;
+    --nav: rgba(0,0,0,0.3);
+}
+
+body.light-mode {
+    --bg: #1b4f9c;
+    --text: #12d4e2;
+    --main: #0077ff;
+    --nav: rgba(3, 7, 71, 0.7);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.4s;
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--nav);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* NAV */
+.navbar a {
+    margin-left: 20px;
+    color: var(--text);
+    text-decoration: none;
+    position: relative;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background: var(--main);
+    transition: 0.3s;
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+.navbar a:hover {
+    color: var(--main);
+}
+
+/* THEME */
+.theme-btn {
+    border: 2px solid var(--main);
+    background: transparent;
+    color: var(--main);
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* HOME */
+.home {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10% 0;
+
+    background: transparent; /* 👈 removes bg so particles show */
+}
+
+.home-img img {
+    width: 400px;   /* adjust as needed */
+    height: auto;
+    object-fit: contain;
+}
+.home-img img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* CONTENT */
+.home-content h1 {
+    font-size: 55px;
+}
+
+.text {
+    color: var(--main);
+}
+
+/* BUTTON */
+.btn-box {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 22px;
+    background: var(--main);
+    color: #000;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+    padding: 120px 10%;
+}
+
+/* ABOUT */
+.about-box {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    border-left: 3px solid var(--main);
+    padding: 20px;
+}
+
+/* SKILLS */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+}
+
+.skill-box {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid var(--main);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+    background: var(--main);
+    color: #000;
+}
+
+/* CONTACT */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid var(--main);
+    background: transparent;
+    color: var(--text);
+    border-radius: 8px;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid var(--main);
+    background: transparent;
+    color: var(--text);
+    border-radius: 8px;
+    outline: none;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+}
+
+/* =========================
+   MODAL STYLE
+========================= */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    background: var(--bg);
+    color: var(--text);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    animation: pop 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.modal-content h2 {
+    color: var(--main);
+    margin-bottom: 10px;
+}
+
+.modal-content button {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background: var(--main);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #000;
+}
+
+@keyframes pop {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+#tsparticles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* behind everything */
+}
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #081b29;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.loader-text {
+    color: #0ef;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+#loader {
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremy Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Boxicons -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Typed.js -->
+<script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+<div id="loader">
+    <div class="loader-text">Loading...</div>
+</div>
+    <div id="tsparticles"></div>
+
+<header class="header">
+    <a href="#home" class="logo">My Portfolio<span>.</span></a>
+
+    <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <div class="home-content">
+        <h3>Hello, I'm</h3>
+        <h1>Jeremy Pantonial</h1>
+        <h3>I'm a <span class="text"></span></h3>
+
+       <div class="home-sci"> <a href="https://facebook.com/pitchimaii" target="_blank" rel="noopener noreferrer"> <i class='bx bxl-facebook'></i>
+     </a> <a href="https://instagram.com/pitchimaii" target="_blank" rel="noopener noreferrer"> <i class='bx bxl-instagram'></i>
+     </a> <a href="https://tiktok.com/@imayss112" target="_blank" rel="noopener noreferrer"> <i class='bx bxl-tiktok'></i> 
+    </a> </div> <a href="#about" class="btn-box">More About Me</a>
+     </div>
+  </div>
+
+  <div class="home-img">
+    <img src="mypic.png" alt="My Picture">
+  </div>
+</section>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Me</h2>
+
+    <div class="about-box">
+        <i class='bx bx-user'></i>
+        <p>
+            I am a passionate web developer who loves creating modern, responsive, and user-friendly websites. I also enjoy working with backend systems and databases.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-box">
+            <i class='bx bxl-html5'></i>
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill-box">
+            <i class='bx bxl-css3'></i>
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill-box">
+            <i class='bx bx-data'></i>
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="skill-box">
+            <i class='bx bx-code-alt'></i>
+            <h3>PHP</h3>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+    <p>🚀 Coming soon...</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form class="contact-form" id="contactForm">
+
+    <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+    <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+    <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+    <button type="submit" class="btn-box" id="submitBtn">
+        Send Message
+    </button>
+
+</form>
+
+    </form>
+</section>
+
+<section id="contact" class="contact"> <h2>Contact Info</h2> <div class="contact-box"> 
+    <p><i class='bx bx-envelope'></i> pantonialjeremy@gmail.com</p> <p><i class='bx bx-phone'></i>
+     +63 951 303 0103</p> <p><i class='bx bx-map'></i>
+     Mercedes, Zamboanga City, Philippines</p> </div> </section>
+
+<script src="script.js"></script>
+
+<!-- SUCCESS MODAL -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <h2>🎉 Message Sent!</h2>
+        <p>Your message was successfully sent.</p>
+        <button id="closeModal">OK</button>
+    </div>
+</div>
+</body>
+</html>
